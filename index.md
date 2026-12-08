@@ -1,3 +1,3 @@
 ---
-title: Welcome to my blog!
+title: Larri's Professional Portfolio - DFIR Enthusiast
 ---
